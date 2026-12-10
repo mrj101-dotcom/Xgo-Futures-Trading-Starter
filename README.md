@@ -1,0 +1,51 @@
+# Garland Futures Trading Starter
+
+**Version: 1.0.0** • **Price: US$19 one-off** • Works offline except live prices • No account needed
+
+## What it is
+
+A futures trading **education starter** for beginners — not a trading platform, not a broker, not financial advice. Learn how futures work, practise risk maths, and paper-trade first.
+
+Open `futures.html` in any browser. Seven screens: Home, Live Charts, Risk Calculator, Trade Planner, 10 Lessons, Journal, Checklist.
+
+## What's inside
+
+- **Live Charts** — real BTC, ETH, SOL prices from CoinGecko (free public API, no key), 24h change, and a BTC chart. These are crypto spot prices for learning — **not** CME / E-mini futures prices, which need a paid data feed.
+- **Risk Calculator** — 1% rule, account size, stop distance, tick value → max loss and position size in contracts.
+- **Trade Planner** — entry, stop-loss, take-profit, contracts → risk, reward, and risk:reward ratio.
+- **10 Lessons** — futures contracts, leverage, margin, long/short, tick size, stop-loss, take-profit, paper trading, prop firms, trading plan and emotions. Plain English.
+- **Journal** — paper trades only, saved in your browser (localStorage), nothing sent anywhere.
+- **Checklist** — 10 boxes to tick before real money. If any is unticked, stay on paper trading.
+
+## Honest limits — read this
+
+- **Education only, not financial advice.** Garland is not a financial adviser.
+- **Futures trading is high-risk. You can lose money, and you can lose more than you put in.**
+- **No guaranteed income, no guaranteed success, no prop-firm funding promise.**
+- **No live real-money trading in this product.** It does not connect to a broker, TradingView, Tradovate, or NinjaTrader. It does not place trades.
+- **No live futures data.** Live prices here are free CoinGecko crypto spot prices. Real E-mini / CME futures data needs a paid feed from a broker or data provider.
+- **No copied metrics, videos, or branding** from My Future Success, NinjaTrader, TradingView, Tradovate, or Take Profit Trader.
+- **Paper-trade first.** Never trade with rent, food, or bill money. Talk to a licensed financial adviser before trading real money.
+- This product does not beat NinjaTrader or TradingView on data, scale, or execution — it beats them on price (US$19 one-off), plain English, and risk-first learning. See `COMPETITION.md`.
+
+## How to use
+
+1. Open `futures.html`.
+2. Read Lesson 1–10.
+3. Use the Risk Calculator before any paper trade.
+4. Plan every paper trade in the Trade Planner.
+5. Record it in the Journal.
+6. Tick all 10 checklist boxes before even considering real money — and talk to a licensed adviser first.
+
+## Files
+
+- `futures.html` — the whole starter (single file)
+- `README.md` — this file
+- `COMPETITION.md` — honest comparison vs My Future Success / NinjaTrader
+- `PRIVACY.md` — collects nothing, journal stays on your device
+- `GEMINI.md` — Gemini 3.8 specs (optional future assistant feature, no key included)
+- `config.example.json` — empty placeholders only
+
+## Price
+
+US$19 one-off. No subscription. Files you keep.
