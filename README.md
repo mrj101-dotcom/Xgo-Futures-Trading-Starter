@@ -1,4 +1,4 @@
-# Garland Futures Trading Starter
+# Xgo Futures Trading Starter
 
 **Version: 1.0.0** • **Price: US$19 one-off** • Works offline except live prices • No account needed
 
@@ -19,7 +19,7 @@ Open `futures.html` in any browser. Seven screens: Home, Live Charts, Risk Calcu
 
 ## Honest limits — read this
 
-- **Education only, not financial advice.** Garland is not a financial adviser.
+- **Education only, not financial advice.** Xgo is not a financial adviser.
 - **Futures trading is high-risk. You can lose money, and you can lose more than you put in.**
 - **No guaranteed income, no guaranteed success, no prop-firm funding promise.**
 - **No live real-money trading in this product.** It does not connect to a broker, TradingView, Tradovate, or NinjaTrader. It does not place trades.

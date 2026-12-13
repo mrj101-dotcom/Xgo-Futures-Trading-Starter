@@ -1,4 +1,4 @@
-# Gemini — Garland Futures Trading Starter
+# Gemini — Xgo Futures Trading Starter
 
 Optional future assistant feature only. No Gemini call is made by this starter today.
 

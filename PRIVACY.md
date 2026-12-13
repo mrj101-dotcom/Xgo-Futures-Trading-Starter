@@ -1,4 +1,4 @@
-# Privacy — Garland Futures Trading Starter
+# Privacy — Xgo Futures Trading Starter
 
 - Collects nothing. No account, no tracking, no analytics, nothing sent anywhere.
 - Your trading journal is saved only in your own browser (localStorage). Clear your browser data to delete it.
